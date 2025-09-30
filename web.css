@@ -1,0 +1,352 @@
+nav{
+    height: 95px;
+    width: 1250px;
+    background-color: black;
+    color: white;
+    font-family: "Asimovian", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    box-shadow: 2px solid white;
+    /* border: 2px solid white; */
+    /* border-radius: 20px; */
+    border-bottom-left-radius: 20px ;
+    border-bottom-right-radius: 20px ;
+    /* margin-top: 5px; */
+    margin-left: 10px;
+    /* position: sticky;  */
+      top: 0;
+      /* z-index: 1000; */
+    
+}
+ 
+*{
+    padding: 0px;
+    margin: 0px;
+    font-family: "Asimovian", sans-serif;
+    
+    
+    
+}
+::selection {
+  background: white;
+  color: black;
+}
+nav>div{
+    padding: 5px;
+    font-size: 50px;
+      
+}
+/* img{
+    height: 50px;
+    width: 50px;
+    border-radius: 100px;
+    
+} */
+/* #logo{
+    display: flex;
+} */
+#logo{
+    display: flex;
+    
+}
+#logo>ol{
+    display: flex;
+    justify-content: space-evenly;
+    /* justify-content: center; */
+    list-style: none;
+    position: relative;
+    font-size: 20px; 
+}
+#logo>a{
+    margin: 50px;
+    
+    
+}
+
+#logo>img{
+    height: 60px;
+    width: 60px;
+    border: 0px solid white;
+    border-radius: 20%;
+    margin-top: 10px;
+    margin-left: 10px;
+    
+}
+
+
+
+ .menu{
+     justify-content: space-evenly;
+     margin-left: 100px;
+     font-size: 20px;  
+     text-decoration: none;
+     color: white; 
+     
+} 
+
+
+
+
+video{
+    height: 400px;
+    width: 1245px;
+    background-color: black;
+    margin-left: 10px;
+    
+    margin-top: 10px;
+    border-radius: 30px;
+    border: 2px solid black;
+     object-fit: cover;
+     overflow: hidden;  
+     box-shadow: 1px 1px 5px 1px black;
+     
+}
+#box>div{
+    height: 500px;
+    width: 280px;
+    background-color: transparent;
+    box-shadow: 2px 2px 10px rgba(0,0,0,1);
+    border-radius: 10px;
+    transition: transform 0.5s ease;
+    /* text-align: center; */
+    border: 1.8px solid black;
+    
+    
+}
+#box {
+    display: flex;                 
+    justify-content: space-evenly; 
+    align-items: center;  
+    margin-top: 30px;  
+    margin-bottom: 30px;        
+}
+#box>div>img{
+    height: 300px;
+    width: 270px;
+    border-radius: 10px;
+    margin-left: 4px;
+    margin-top: 4px;
+   
+    
+}
+#box>div:hover{
+    transform: scale(1.02);
+}
+#box>div>.book{
+    height: 250px;
+    width: 270px;
+    margin-top: 55px;
+}
+#box>div>.air{
+    height: 300px;
+    width: 270px;
+    margin-left:5px;
+    margin-top: 5px;
+
+    
+}
+/* #box>div>h2{
+    font-size: 30px;
+
+    
+} */
+/* #box>div>p{
+    color: gray;
+    font-size: 15px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+} */
+#box>div>h1>p{
+    color: gray;
+    font-size: 22px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    display: inline-block;  
+    
+}
+#txt{
+    text-align: center;
+    margin-top: 10px;
+}
+#txt>h2{
+    font-size: 30px;
+}
+#txt>p{
+    color: gray;
+    font-size: 15px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    
+}
+#box>div>h1{
+    margin-left: 45px;
+    margin-top: 10px;
+    font-size: 22px;
+}
+#box>div>h1>p{
+    
+    margin-left: 5px;
+    
+}
+/* .btn{
+    height: 100px;
+    width: 200px;
+    margin-left: 50px;
+    margin-top: 40px;
+    border-radius: 10px;
+    background-color: black;
+    color: white;
+    padding: 10px;
+    padding-left: 5px;
+    /* display: inline-block;  */
+    /* margin: 30px;
+    justify-content: space-evenly;
+
+
+    
+} */ 
+
+.btn-group {
+    display: flex;
+    justify-content: space-evenly; 
+    align-items: center;
+    margin-top: 30px;
+    margin-top: 3px;
+}
+
+.btn {
+    height: 40px;
+    width: 110px;
+    border-radius: 10px;
+    background-color: white;
+    color: black;
+    border: 2px solid black;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s ease;
+    
+    
+}
+/* .btn>a{
+    text-decoration: none;
+    
+} */
+
+#box>div>#figphone{
+    width: 270px;
+}
+
+.btn:hover {
+    background-color: black; 
+    transform: scale(1.05);
+    text-decoration: none;
+    color: white;
+    border: 2px solid black;
+}
+/* #box>div>.air1{
+    height: 300px;
+    width: 270px;
+    margin-left:5px;
+    margin-top: px;
+
+    
+} */
+
+#title{
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: x;
+}
+
+
+footer {
+  background-color: #111;
+  color: #fff;
+  padding: 40px 20px;
+  border-radius: 20px;
+  margin-top: 50px;
+  margin-left: 22px;
+  margin-right: 22px;
+  margin-bottom: 10px;
+}
+.footer-about p{
+    font-size: 15px;
+}
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.footer-container div {
+  flex: 1;
+  width: 200px;
+}
+
+.footer-container h3 {
+  margin-bottom: 10px;
+}
+
+.footer-container ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-container ul li {
+  margin-bottom: 8px;
+}
+
+.footer-container ul>li>a {
+  text-decoration: none;
+  color: #bbb;
+  transition: color 0.3s;
+}
+
+.footer-container ul>li :hover {
+  color: #fff;
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 3px solid #444;
+  padding-top: 15px;
+  /* margin-top: 20px; */
+  font-size: 14px;
+  color: #aaa;
+}
+
+.top-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 40px;
+      background: black;
+      color: #fff;
+      text-decoration: none;
+      padding: 12px 16px;
+      border-radius: 50px;
+      font-size: 20px;
+      box-shadow: 0 2px 6px black;
+      transition: background 0.2s;
+    }
+    .top-btn:hover {
+      color: black;
+      background-color: white;
+      border: 2px solid black;
+    }
+    .hero {
+  text-align: center;
+  padding: 80px 20px;
+  color: black;
+}
+
+.hero h1 {
+  font-size: 50px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 18px;
+  opacity: 0.8;
+}
+
+    
+    
+
